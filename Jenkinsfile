@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         REGISTRY = "localhost:5000"
-        IMAGE_NAME = "varsh-app"
+        IMAGE_NAME = "abh-app"
     }
 
     stages {
